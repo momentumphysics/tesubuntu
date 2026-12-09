@@ -9,7 +9,7 @@ jobs:
     runs-on: self-hosted
     steps:
       - name: Tarik Kode Terbaru
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Update Kontainer Docker
         run: |
