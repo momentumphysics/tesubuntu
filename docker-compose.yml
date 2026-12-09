@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    container_name: gdgoc-web-app
+    ports:
+      - "8080:80"
+    restart: always
+
